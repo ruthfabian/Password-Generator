@@ -68,10 +68,12 @@ hr{
 
 .display-box{
     background: #4cc9f0;
+    width: 180px;
+    height: 30px;
     border-radius: 5px;
     margin-right: 20px;
     margin-top: 30px;
     margin-bottom: 10px;
     color: rgb(10, 10, 121);
-    padding: 5px 25px;
+    padding: 5px 0;
 }
