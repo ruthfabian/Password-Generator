@@ -5,13 +5,26 @@
 
 body{
     background: rgb(10, 10, 121);
-    color: white;
+    color: #4cc9f0;
+    font-family: 'spinnaker', sans-serif;
+}
+
+#container{
+    margin-top: 100px;
+    border:  5px solid #4cc9f0;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 30px;
+    max-width: fit-content;
+}
+
+#content{
+    padding-left: 20px;
 }
 
 h1{
-    width: 500px;
-    margin: 30px 0;
-    text-align: left;
+    margin: 10px 0;
 }
 
 span{
@@ -19,34 +32,46 @@ span{
 }
 
 p{
-    font-size: 20px;
+    font-size: 18px;
+    margin-bottom: 50px;
 }
 
 button{
     background: magenta;
-    margin: 20px 0;
-    color: white;
+    color:  rgb(10, 10, 121);
+    font-weight: bold;
     padding: 10px;
     border-radius: 5px;
     border: none;
+    margin-bottom: 20px;
+}
+
+button:hover{
+    cursor: pointer;
+    color: white;
+}
+
+hr{
+    width: 100%;
 }
 
 
 
 #display{
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    color: black;
+    padding-left: 20px;
+    
 }
 
 .display-box{
-    background: white;
-    width: 200px;
-    height: 20px;
+    background: #4cc9f0;
     border-radius: 5px;
-    margin-right: 30px;
+    margin-right: 20px;
     margin-top: 30px;
     margin-bottom: 10px;
+    color: rgb(10, 10, 121);
+    padding: 5px 25px;
 }
